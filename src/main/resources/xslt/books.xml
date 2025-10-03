@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="books.xsd">
+    <book id="b1">
+        <title>Effective Java</title>
+        <author>Joshua Bloch</author>
+        <year>2018</year>
+    </book>
+    <book id="b2">
+        <title>Clean Code</title>
+        <author>Robert C. Martin</author>
+        <year>2008</year>
+    </book>
+    <book id="b3">
+        <title>Hard code</title>
+        <author>Robert</author>
+        <year>2018</year>
+    </book>
+    <book id="b4">
+        <title>Patterns</title>
+        <author>Max Verstappen</author>
+        <year>2023</year>
+    </book>
+    <book id="b5">
+        <title>Patterns</title>
+        <author>Max Verstappen</author>
+        <year>2023</year>
+    </book>
+    <book id="b11">
+        <title>Patterns</title>
+        <author>Max Verstappen</author>
+        <year>2023</year>
+    </book>
+    <book id="b10">
+        <title>Patterns</title>
+        <author>Max Verstappen</author>
+        <year>2023</year>
+    </book>
+    <book id="b6">
+        <title>Patterns</title>
+        <author>Max Verstappen</author>
+        <year>2023</year>
+    </book>
+    <book id="b7">
+        <title>Patterns</title>
+        <author>Max Verstappen</author>
+        <year>2023</year>
+    </book>
+    <book id="b8">
+        <title>Patterns</title>
+        <author>Max Verstappen</author>
+        <year>2023</year>
+    </book>
+    <book id="b9">
+        <title>Patterns</title>
+        <author>Max Verstappen</author>
+        <year>2023</year>
+    </book>
+</catalog>

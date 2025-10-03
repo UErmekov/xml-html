@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<football xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="football.xsd">
+    <footballer id="1">
+        <name>Cristiano Ronaldo</name>
+        <age>23</age>
+        <club>Manchester United</club>
+    </footballer>
+    <footballer id="2">
+        <name>Ricardo Kaka</name>
+        <age>26</age>
+        <club>Milan</club>
+    </footballer>
+    <footballer id="3">
+        <name>Paolo Maldini</name>
+        <age>25</age>
+        <club>Milan</club>
+    </footballer>
+    <footballer id="4">
+        <name>Kylian Mbappé</name>
+        <age>26</age>
+        <club>Real Madrid</club>
+    </footballer>
+</football>
